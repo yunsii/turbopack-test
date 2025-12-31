@@ -2,13 +2,18 @@ import {
   Button
 } from './button'
 
+import styles from './index.module.scss'
+
 export default function Home() {
   const [count, setCount] = useState(0);
 
   return (
-    <div>
+    <div className={styles.test}>
       <h1>Welcome to the Home Page</h1>
-      <p>Current count: {count}</p>
+      <div className="container">
+
+      <p className='font-bold'>Current count: {count}</p>
+      </div>
       <Button onClick={() => setCount(count + 1)}>Increment</Button>
     </div>
   );

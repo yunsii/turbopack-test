@@ -1,0 +1,9 @@
+@reference "#tailwind.css";
+
+.test {
+  // This case will throw error: Parsing CSS source code failed
+  // :global(.container > .font-bold, .b .c > tr > td) {
+  :global(.container > .font-bold), :global(.b .c > tr > td) {
+    @apply text-red-500
+  }
+}
