@@ -18,3 +18,11 @@ export default function Home() {
     </div>
   );
 }
+
+export async function getServerSideProps() {
+  console.log("Fetching server-side props...");
+  console.log("Instrumentation registered:", globalThis._instrumentation_registered);
+  return {
+    props: {},
+  };
+}

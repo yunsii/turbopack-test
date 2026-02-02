@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   pageExtensions: ["page.tsx", "page.ts", "page.jsx", "page.js"],
+  output: "standalone",
   turbopack: {
     rules: {
       "*.{js,jsx,ts,tsx}": {
@@ -38,7 +39,7 @@ const nextConfig: NextConfig = {
                 },
               ],
               dts: true,
-              logLevel: 4,
+              logLevel: 1,
             },
           },
         ],
